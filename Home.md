@@ -131,13 +131,13 @@ Não houve transbordo de tarefas. Algumas histórias exigiram mais do que outras
 
 ## 3.5 Backlog inicial × backlog final
 
-Board ao final do SPRINT 1
+**Backlog inicial (fim da Sprint 1):** a Sprint 2 planejada (SCRUM-10 a SCRUM-12) e as outras 7 histórias no backlog, todas "A fazer".
 
-![Board ao final da Sprint 1](docs/img/sprint1.png)
+![Backlog inicial ao fim da Sprint 1](docs/img/backlog-inicial.png)
 
-Board ao final do SPRINT 4
+**Backlog final (fim da Sprint 4):** vazio, nenhuma história ficou pendente.
 
-![Board ao final da Sprint 4](docs/img/sprint2.png)
+![Backlog final ao fim da Sprint 4](docs/img/backlog-final.png)
 
 Tudo que foi planejado foi executado, apesar de algumas features terem sido mais difíceis que outras no âmbito da implementação.
 
